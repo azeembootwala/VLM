@@ -165,3 +165,7 @@ uv run ruff format src     # format
   generalisation.
 - Plot the learned embeddings in 2-D with PCA or t-SNE.
 - Swap the CNN for a small Vision Transformer (ViT) using patch embeddings.
+
+## License
+
+[MIT](LICENSE)
